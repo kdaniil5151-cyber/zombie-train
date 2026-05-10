@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+*.apk
+*.jar
+*.aar
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Local properties
+local.properties
+
+# Kotlin
+*.kt.bak
+out/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db

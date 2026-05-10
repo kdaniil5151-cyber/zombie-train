@@ -1,0 +1,16 @@
+plugins {
+    id 'kotlin'
+}
+
+kotlin {
+    jvmToolchain(11)
+}
+
+dependencies {
+    implementation "com.badlogicgames.gdx:gdx:1.11.0"
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.8.0"
+}
+
+sourceSets {
+    main.kotlin.srcDirs = ['src/main/kotlin']
+}

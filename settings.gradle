@@ -1,0 +1,3 @@
+rootProject.name = 'ZombieTrainSurvival'
+include ':core'
+include ':android'
